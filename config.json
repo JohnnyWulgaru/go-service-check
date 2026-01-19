@@ -1,0 +1,22 @@
+{
+  "services": [
+    {
+      "name": "weather-prod",
+      "url": "http://10.20.70.111:8080",
+      "env": "prod",
+      "healthy": true
+    },
+    {
+      "name": "weather-dev",
+      "url": "http://10.20.70.112:8080",
+      "env": "dev",
+      "healthy": false
+    },
+    {
+      "name": "auth-service",
+      "url": "https://auth.example.com",
+      "env": "prod",
+      "healthy": true
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+###
+# curl "http://localhost:8080/services?env=prod&healthy=true"
+GET http://localhost:8080/services?env=prod&healthy=true
+
+###
+
+# curl "http://localhost:8080/services?env=prod&healthy=false"
+GET http://localhost:8080/services?env=dev&healthy=false
+
+###
+
+# curl "http://localhost:8080/services?env=prod&healthy=false"
+GET http://localhost:8080/services?env=dev&healthy=true
+
+###
+
+# curl "http://localhost:8080/services?env=nonexistant
+GET http://localhost:8080/services?env=nonexistant
+
+###
+
+# curl "http://localhost:8080/services/weather-prod"
+GET http://localhost:8080/services/weather-prod
+
+###
